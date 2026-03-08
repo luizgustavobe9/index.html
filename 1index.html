@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gerador de Prompts TikTok</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+padding:40px;
+background:#111;
+color:white;
+}
+
+input{
+padding:10px;
+width:250px;
+}
+
+button{
+padding:10px 20px;
+background:#ff0050;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+#resultado{
+margin-top:20px;
+font-size:18px;
+white-space:pre-line;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Gerador de Prompts para TikTok Shop</h1>
+
+<input id="produto" placeholder="Digite o produto">
+
+<br><br>
+
+<button onclick="gerar()">Gerar Prompt</button>
+
+<div id="resultado"></div>
+
+<script>
+
+function gerar(){
+
+let produto = document.getElementById("produto").value;
+
+let prompt = `
+🎬 Roteiro para vender ${produto}
+
+1️⃣ Gancho:
+"Eu descobri o melhor ${produto} da internet!"
+
+2️⃣ Mostre o produto funcionando
+
+3️⃣ Fale 3 benefícios rápidos
+
+4️⃣ Finalize:
+"Link na bio antes que acabe!"
+`;
+
+document.getElementById("resultado").innerText = prompt;
+
+}
+
+</script>
+
+</body>
+</html>
